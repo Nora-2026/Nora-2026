@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi,I'm Qianyu Tao 👋
 
-<!--
-**Nora-2026/Nora-2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a graduate student at the University of Chinese Academy of Sciences (**UCAS**). I'm interested in how AI models understand language, generate video, and interact with the physical world. I also want to explore how AI can help scientists make new discoveries.
 
-Here are some ideas to get you started:
+## Research Interests
+- Large Language Models (LLMs)
+- Video Generation Models
+- AI for Science (AI4S)
+- Embodied AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+
+Feel free to reach out at <taoqianyu26@mails.ucas.ac.cn>.
